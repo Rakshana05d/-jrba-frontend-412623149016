@@ -3,7 +3,6 @@
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>Thendral Organics – Shop</title>
@@ -50,45 +49,38 @@
 
             <h2>Our Organic Products</h2>
 
+            <!-- Search Box -->
+            <label for="search-input">Search Products:</label>
+
             <input type="search" id="search-input" placeholder="Search products...">
 
+            <!-- Category Filter Buttons -->
             <div id="filter-buttons">
-                <button type="button">All</button>
-                <button type="button">Millets</button>
-                <button type="button">Oils</button>
-                <button type="button">Spices</button>
-                <button type="button">Snacks</button>
+                <button type="button" aria-pressed="true">All</button>
+                <button type="button" aria-pressed="false">Millets</button>
+                <button type="button" aria-pressed="false">Oils</button>
+                <button type="button" aria-pressed="false">Spices</button>
+                <button type="button" aria-pressed="false">Snacks</button>
             </div>
 
-            <p id="result-count">
-                Showing 4 of 4 products
+            <!-- Result Count -->
+            <p id="result-count" aria-live="polite">
+                Showing 0 of 10 products
             </p>
 
-            <p id="status" role="status"></p>
+            <!-- Loading and Error Status -->
+            <p id="status" role="status" aria-live="polite"></p>
 
+            <!-- Dynamic Product Grid -->
             <div id="product-grid">
 
-                <!-- Sample Product -->
-                <article class="product-card">
-
-                    <img src="https://placehold.co/400x250/FFF8E1/2E7D32?text=Organic+Millets" alt="Organic millets">
-
-                    <h3>Organic Foxtail Millet</h3>
-
-                    <p>Category: Millets</p>
-
-                    <p>Price: ₹120.00</p>
-
-                    <button type="button">Add to Cart</button>
-
-                </article>
-
             </div>
+
+            <!-- Shopping Cart -->
             <div id="cart-items">
                 <h3>Your Shopping Cart</h3>
                 <p>Your cart is empty.</p>
             </div>
-
 
         </section>
 
@@ -109,9 +101,7 @@
 
         <h2>Contact Us</h2>
 
-        <p>
-            12, Gandhipuram, Coimbatore – 641012
-        </p>
+        <p>12, Gandhipuram, Coimbatore – 641012</p>
 
         <p>WhatsApp: 98765 43210</p>
 
@@ -119,7 +109,9 @@
 
     </footer>
 
-    <script src="script.js"></script>
+    <!-- JavaScript Files -->
+    <script src="data/js/cart.js"></script>
+    <script src="data/js/app.js"></script>
 
 </body>
 
