@@ -210,3 +210,37 @@ input:focus-visible {
         font-size: 42px;
     }
 }
+
+/* Accessibility improvements */
+
+/* Clear keyboard focus */
+*:focus-visible {
+    outline: 3px solid #2e7d32;
+    outline-offset: 3px;
+}
+
+/* Make buttons easy to use */
+button {
+    cursor: pointer;
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Skip link accessibility */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background-color: #2e7d32;
+    color: white;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
