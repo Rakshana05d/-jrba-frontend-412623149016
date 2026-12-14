@@ -58,7 +58,7 @@ function displayProducts() {
     productGrid.innerHTML = "";
 
     filteredProducts.forEach(product => {
-        const card = document.createElement("div");
+        const card = document.createElement("article");
         card.className = "product-card";
 
         card.innerHTML = `
