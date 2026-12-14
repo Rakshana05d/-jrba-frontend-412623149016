@@ -1,0 +1,212 @@
+/* AI-assisted (ChatGPT), checked by me. */
+
+/* 1. Website Colours */
+:root {
+    --green: #2E7D32;
+    --cream: #FFF8E1;
+    --text: #1B1B1B;
+    --white: #FFFFFF;
+}
+
+/* 2. Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+    background-color: var(--white);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 3. Header */
+header {
+    background-color: var(--green);
+    color: var(--white);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 12px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 12px 0;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+header p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* 4. Hero Section */
+#home {
+    background-color: var(--cream);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+#home h2 {
+    color: var(--green);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    margin-bottom: 25px;
+}
+
+#home a {
+    display: inline-block;
+    background-color: var(--green);
+    color: var(--white);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* 5. Products Section */
+#products {
+    padding: 45px 5%;
+    text-align: center;
+}
+
+#products h2,
+#about h2 {
+    color: var(--green);
+    margin-bottom: 20px;
+}
+
+#search-input {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 20px 0;
+    border: 1px solid #999;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#filter-buttons button {
+    padding: 10px 18px;
+    background-color: var(--cream);
+    color: var(--green);
+    border: 1px solid var(--green);
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* 6. Product Grid */
+#product-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    margin: 12px;
+}
+
+.product-card p {
+    margin: 8px;
+}
+
+.product-card button {
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* 7. About Section */
+#about {
+    background-color: var(--cream);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* 8. Footer */
+footer {
+    background-color: var(--green);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+/* 9. Keyboard Accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #F9A825;
+    outline-offset: 3px;
+}
+
+/* 10. Tablet View */
+@media (min-width: 600px) {
+    #product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 11. Desktop View */
+@media (min-width: 1024px) {
+    #product-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    #home h2 {
+        font-size: 42px;
+    }
+}

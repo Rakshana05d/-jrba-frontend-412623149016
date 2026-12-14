@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Thendral Organics – Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>Thendral Organics</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <p>
+            Cart:
+            <span id="cart-count">0</span> items |
+            <span id="cart-total">₹0.00</span>
+        </p>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home">
+            <h2>Freshness from Nature to Your Home</h2>
+
+            <p>
+                Fresh millets and cold-pressed oils
+                from local farms.
+            </p>
+
+            <a href="#products">Shop Now</a>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products">
+
+            <h2>Our Organic Products</h2>
+
+            <input type="search" id="search-input" placeholder="Search products...">
+
+            <div id="filter-buttons">
+                <button type="button">All</button>
+                <button type="button">Millets</button>
+                <button type="button">Oils</button>
+                <button type="button">Spices</button>
+                <button type="button">Snacks</button>
+            </div>
+
+            <p id="result-count">
+                Showing 1 of 1 products
+            </p>
+
+            <p id="status" role="status"></p>
+
+            <div id="product-grid">
+
+                <!-- Sample Product -->
+                <article class="product-card">
+
+                    <img src="https://placehold.co/400x250/FFF8E1/2E7D32?text=Organic+Millets" alt="Organic millets">
+
+                    <h3>Organic Foxtail Millet</h3>
+
+                    <p>Category: Millets</p>
+
+                    <p>Price: ₹120.00</p>
+
+                    <button type="button">Add to Cart</button>
+
+                </article>
+
+            </div>
+            <div id="cart-items">
+                <h3>Your Shopping Cart</h3>
+                <p>Your cart is empty.</p>
+            </div>
+
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Us</h2>
+
+            <p>
+                We provide natural and healthy organic
+                products from local farms.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            12, Gandhipuram, Coimbatore – 641012
+        </p>
+
+        <p>WhatsApp: 98765 43210</p>
+
+        <p>© 2026 Thendral Organics</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
