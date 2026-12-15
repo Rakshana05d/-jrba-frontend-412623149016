@@ -1,59 +1,50 @@
 
-let cart = [];
+const cart = [];
 
 function addToCart(product) {
-    const existingProduct = cart.find(item => item.id === product.id);
+   const existing = cart.find(item => item.id === product.id);
 
-    if (existingProduct) {
-        existingProduct.quantity++;
+    if (existing) {
+        existing.qty += 1;
     } else {
         cart.push({
-            ...product,
-            quantity: 1
+            id: product.id,
+            name: product.name,
+            price: product.price,
+            qty: 1
         });
     }
 
-    updateCart();
+    renderCart();
 }
 
-function updateCart() {
-    const cartCount = document.getElementById("cart-count");
-    const cartTotal = document.getElementById("cart-total");
-    const cartItems = document.getElementById("cart-items");
-
-    const totalItems = cart.reduce(
-        (total, item) => total + item.quantity,
-        0
-    );
-
-    const totalPrice = cart.reduce(
-        (total, item) => total + item.price * item.quantity,
-        0
-    );
-
-    cartCount.textContent = totalItems;
-
-    cartTotal.textContent = totalPrice.toLocaleString("en-IN", {
-        style: "currency",
-        currency: "INR"
-    });
-
-    if (cart.length === 0) {
-        cartItems.innerHTML = `
-            <h3>Your Shopping Cart</h3>
-            <p>Your cart is empty.</p>
-        `;
-        return;
+function removeFromCart(id) {
+    const index = cart.findIndex(item => item.id === id);
+   
+    if (index !== -1) {
+        cart.splice(index, 1);
+        renderCart();
     }
+}
 
-    cartItems.innerHTML = "<h3>Your Shopping Cart</h3>";
+function getCartTotal() {
+    let total = 0;
 
-    cart.forEach(item => {
-        const itemElement = document.createElement("p");
+    for (let i = 0; i < cart.length; i++) {
+    total += cart[i].price * cart[i].qty;
+}
+    return total;
+}
 
-        itemElement.textContent =
-            `${item.name} - Quantity: ${item.quantity} - ₹${item.price * item.quantity}`;
+function renderCart() {
+    let count = 0;
 
-        cartItems.appendChild(itemElement);
-    });
+for (let i = 0; i < cart.length; i++) {
+    count += cart[i].qty;
+}
+
+document.getElementById("cart-count").textContent = count;
+
+    document.getElementById("cart-total").textContent =
+        "₹" + getCartTotal().toFixed(2);
 }
